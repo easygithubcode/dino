@@ -1,0 +1,17 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAu8sMAAAAAAC93csAAAAAAN3c3QwAAAAAXcXdywAAsLtb1dzNAAC7VVtV3M0AsFtVvVXbzQCw1dFVvdXNALAV/1VVVc2wu/W/RVVVxVu8VdVEVVXFtbBV3URVVbULANtERFVVuwAA8ExEW9ULAAAAALSwuwAAAAAACwAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "duckee"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAAAcAAAAAAAB3BwAAAAAAcHcHAAAAAHB3dwcAAAAAd3d3BwAAAHd3d3cHAOBwd3d3d+fu7nd3d3d35+7ud3d3d3fn7u5wd3d3d+fu7gB3d3d3BwDgAAB3d3cHAAAAAHB3dwcAAAAAAHB3BwAAAAAAAHcHAAAAAAAAAAcAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "pinetree"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
