@@ -5,9 +5,19 @@
         "displayName": "duckee"
     },
     "image2": {
-        "data": "hwQQABAAAAAAAAAAAAcAAAAAAAB3BwAAAAAAcHcHAAAAAHB3dwcAAAAAd3d3BwAAAHd3d3cHAOBwd3d3d+fu7nd3d3d35+7ud3d3d3fn7u5wd3d3d+fu7gB3d3d3BwDgAAB3d3cHAAAAAHB3dwcAAAAAAHB3BwAAAAAAAHcHAAAAAAAAAAcAAA==",
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAABwAAAAAAAHcHAAAAAABwdwcAAAAAcHd3BwAAAHB3d3fn7u4Ad3d3d+fu7nd3d3d35+7ud3d3d3fn7u4Ad3d3d+fu7gBwd3d3BwAAAABwd3cHAAAAAABwdwcAAAAAAAB3BwAAAAAAAAAHAAAAAAAAAAAAAA==",
         "mimeType": "image/x-mkcd-f4",
         "displayName": "pinetree"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAABwAAAAAAAHcHAAAAAAAwdwcAAAAAcHd3BwAAAHB3lyfn7u4Ad3d3d+fu7nd3R3d35+7ud3h3d3fn7u4Ad3d3d+fu7gBwd3p1BwAAAABwd3cHAAAAAABwdwcAAAAAAAB3BwAAAAAAAAAHAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "pinetree0"
+    },
+    "image4": {
+        "data": "hwQQABAAAAAAAAAGEB13ZwAAAHB3cXd3AAAQx3d3xncAANFxdmd3dwBgF3d3ZndnAGB3d2cXd3cAEHdnZ9FxdxDRcXdmF3dnABB3fHZ2x3cAAHd3d2d3dwAAZhd3dmd3AAB20XF3d3YAAHAXd3cXdwAAAHd3d9FxAAAAAGd8F3cAAAAAcHd2Zg==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "pinetree1"
     },
     "*": {
         "mimeType": "image/x-mkcd-f4",
